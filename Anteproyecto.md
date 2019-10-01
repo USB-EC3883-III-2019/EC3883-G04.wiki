@@ -38,6 +38,11 @@ Este stepper puede rotar tanto en sentido horario como antihorario según sea ne
 
 ![Tabla de Control para Incrementos a Medio Paso](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Tabla%20de%20Control%20Motor%20Medio%20Paso.png)
 
+Cada Paso del motor lo desplaza apróximadamente 7 grados por lo que un medio paso lo desplaza unos 3.5 grados. Sin embargo, los medios pasos no son tan estables como los pasos completos. Un paso completo toma aproximadamente 80 milisegundos en estabilizar el ángulo como se puede apreciar en la gráfica del dattasheet.
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Angulo%20por%20Paso.png)
+
+Los medios pasos se dan en intercambio de medio paso fuerte seguido de medio paso débil debido a la manera en que el motor energiza sus embobinados.
 ***
 
 ### Interfaz
