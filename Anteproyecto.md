@@ -1,3 +1,40 @@
-##  SOLINDAR
+#   SOLINDAR
+![image](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Solindar.png)
+
+El proyecto consiste en la elaboración de un SONAR/LIDAR de dos dimensiones el cual debe cumplir con los siguientes requerimientos:
+
+* Sensor de ultrasonido SRF04
+* Sensor infrarrojo SHARP GP2Y0A21YK
+* Motor de pasos AIRPAX
+* Microcontrolador DEMOQE128
+* Comunicación via bluetooth
+* Interfaz que muestre un mapeo de los objetos medidos
+
+La finalidad y funcionamiento de dicho dispositivo consiste en lograr que sea capaz de medir con la mejor presición posible las distancias de los objetos que tendrá cerca. El motor de pasos estará configurado por el microcontroaldor para que gire una cierta cantidad de grados e invierta su sentido de giro al llegar a su máxima rotación, siguiendo asi su funcionamiento de forma continua. Al mismo tiempo, sobre el motor estarán acoplados los dos sensores que se encargarán de tomar las medidas cada vez que el motor gire, la data será adquirida por el microcontrolador el cual se encargará de realizar el empaquetado y filtrado de la data, para que posteriormente sea enviada mediante bluetooth a una interfaz gráfica donde se mostrarán un mapeo de los puntos medidos por los sensores. El dispositivo debe ser capaz de funcionar tanto con los dos sensores a la vez como individualmente.
+
+![image](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Diagrama%20general.png)
 
 
+***
+
+### Sensores
+
+
+***
+
+### Circuito de protección
+
+
+***
+
+### Microcontrolador
+
+
+***
+
+### Motor
+
+
+***
+
+### Interfaz
