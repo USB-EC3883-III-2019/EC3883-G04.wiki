@@ -33,6 +33,8 @@ La finalidad y funcionamiento de dicho dispositivo consiste en lograr que sea ca
 ***
 
 ### Motor
+El motor a utilizar en el proyecto es un motor de paso o stepper de Thomson Airpax Mechatronics.
+Este stepper puede rotar tanto en sentido horario como antihorario según sea necesario y es controlado mediante una serie de señales enviadas en una secuencia específica que indica el sentido del paso a tomar. A continuación se puede apreciar una tabla de la secuencia necesaria para hacer el motor rotar en incrementos de "Medios Pasos".
 
 
 ***
