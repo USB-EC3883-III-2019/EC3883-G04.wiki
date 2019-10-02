@@ -67,3 +67,4 @@ Los medios pasos se dan en intercambio de medio paso fuerte seguido de medio pas
 ***
 
 ### Interfaz
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Diagrama%20General%20Aplicaci%C3%B3n.png)
