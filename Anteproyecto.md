@@ -65,6 +65,18 @@ Cada Paso del motor lo desplaza apróximadamente 7 grados por lo que un medio pa
 
 Los medios pasos se dan en intercambio de medio paso fuerte seguido de medio paso débil debido a la manera en que el motor energiza sus embobinados.
 ***
-La data transferida a la computadora mediante Bluetooth/Serial pasa a ser procesada por una aplicación que será programada en Matlab. Esta aplicación se encargará de desentramar la data, calcular las posiciones de los objetos detectados y realizar un mapeo para poder visualizarlo. El diagrama general de la aplicación se puede apreciar en la siguiente figura.
+
 ### Interfaz
+
+La data transferida a la computadora mediante Bluetooth/Serial pasa a ser procesada por una aplicación que será programada en Matlab. Esta aplicación se encargará de desentramar la data, calcular las posiciones de los objetos detectados y realizar un mapeo para poder visualizarlo. El diagrama general de la aplicación se puede apreciar en la siguiente figura.
+
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Diagrama%20General%20Aplicaci%C3%B3n.png)
+
+En la siguiente figura se puede apreciar un diagrama simplificado de la relación de posición entre nuestro montaje observador (en amarillo) y un potencial objeto a detectar (circulo negro). 
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Diagrama%20Observador.png)
+
+Los datos recibidos por serial son la Posición medida y la cuenta de pasos realizados por el motor de paso o stepper.
+Por lo tanto, antes de graficar la posición del objeto es necesario calcular el valor del ángulo de posición y, posteriormente, utilizarlo para calcular los valores de posición x e y de nuestro objeto detectado. Las fórmulas tentativas para dichos calculos se diseñaron para desplazamientos de 3.5 grados por cada valor contado (utilizando una secuencia de 8 medios pasos) y se pueden apreciar en la siguiente figura.
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/C%C3%A1lculo%20de%20Posici%C3%B3n.png)
