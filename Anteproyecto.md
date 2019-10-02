@@ -19,6 +19,7 @@ La finalidad y funcionamiento de dicho dispositivo consiste en lograr que sea ca
 
 ### Sensor de ultrasonido
 El sensor a utilizar será el SRF04, el cual posee un rango de operación efectiva de aproximadamente 30 grados. 
+
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Rango%20sonar.JPG)
 
 Para activarlo habrá que enviarle un pulso de disparo, el cual activará una rafaga sónica de 8 impulsos ultrasónicos. Al regresar la onda de eco la data será enviada al microcontrolador el cual se encargará de medir el tamaño del pulso de eco y escalar su valor a una medida en centímetros.
@@ -35,6 +36,19 @@ Para activarlo habrá que enviarle un pulso de disparo, el cual activará una ra
 ***
 
 ### Microcontrolador
+En principio se estableció el siguiente diagrama como procedimiento a seguir para la codificación del microcontrolador:
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Proceso%20de%20la%20data.png)
+
+Para el procesamiento de la data se debe tomar en cuenta que el sensor infrarrojo es analógico, por lo tanto la data sera adquirida mediante el ADC del microcontrolador y posteriormente aplicarle el filtrado de la data y guardado en memoria. Por otro lado el sonar envía un pulso de eco el cual deberá ser medido con unas de las funciones del micro. Luego, se realiza la conversión a distancia mediante la ecuación (tiempo de pulso)/58. El cual dará la medida en centimetros y de esta forma se reduce el tamaño de la data a enviar lo que facilita el entramado de la misma. Los sensores irán tomando muestras cada vez que el motor de un paso. 
+
+Antes de relizar algun movimiento del motor, el microcontrolador deberá comprobar si éste a alcanzado su posición máxima para poder decidir si invertir el sentido de giro del motor. Cada vez que éste se mueva, se estará llevando un registro de su posición, ya que esta información es necesaria para llevar el registro de movimiento en la interfaz.
+
+Para el entramado de la data se decidió utilizar 4 bytes de la siguiente manera:
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Entramado.png)
+
+Se tomaron 6 bits para el posicionamiento del motor tomando como el caso donde se utilice la configuración de medio paso. Por otra parte, la data del sonar se estableció calculando la medida máxima confiable del dispositivo, siendo de 370cm aproximadamente. Finalmente, para el sensor infrarrojo se estableció como resolución del ADC a 12bits. 
 
 
 ***
@@ -45,7 +59,7 @@ Este stepper puede rotar tanto en sentido horario como antihorario según sea ne
 
 ![Tabla de Control para Incrementos a Medio Paso](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Tabla%20de%20Control%20Motor%20Medio%20Paso.png)
 
-Cada Paso del motor lo desplaza apróximadamente 7.5 grados por lo que un medio paso lo desplaza unos 3.75 grados. Sin embargo, los medios pasos no son tan estables como los pasos completos. Un paso completo toma aproximadamente 80 milisegundos en estabilizar el ángulo como se puede apreciar en la gráfica del dattasheet.
+Cada Paso del motor lo desplaza apróximadamente 7 grados por lo que un medio paso lo desplaza unos 3.5 grados. Sin embargo, los medios pasos no son tan estables como los pasos completos. Un paso completo toma aproximadamente 80 milisegundos en estabilizar el ángulo como se puede apreciar en la gráfica del dattasheet.
 
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Angulo%20por%20Paso.png)
 
