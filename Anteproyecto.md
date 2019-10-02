@@ -17,9 +17,16 @@ La finalidad y funcionamiento de dicho dispositivo consiste en lograr que sea ca
 
 ***
 
-### Sensores
+### Sensor de ultrasonido
+El sensor a utilizar será el SRF04, el cual posee un rango de operación efectiva de aproximadamente 30 grados. 
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Rango%20sonar.JPG)
 
+Para activarlo habrá que enviarle un pulso de disparo, el cual activará una rafaga sónica de 8 impulsos ultrasónicos. Al regresar la onda de eco la data será enviada al microcontrolador el cual se encargará de medir el tamaño del pulso de eco y escalar su valor a una medida en centímetros.
 
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Diagrama%20de%20tiempos%20SRF04.GIF)
+
+***
+### Sensor infrarrojo
 ***
 
 ### Circuito de protección
