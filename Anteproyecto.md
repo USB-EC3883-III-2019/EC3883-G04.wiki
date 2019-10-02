@@ -65,6 +65,6 @@ Cada Paso del motor lo desplaza apróximadamente 7 grados por lo que un medio pa
 
 Los medios pasos se dan en intercambio de medio paso fuerte seguido de medio paso débil debido a la manera en que el motor energiza sus embobinados.
 ***
-
+La data transferida a la computadora mediante Bluetooth/Serial pasa a ser procesada por una aplicación que será programada en Matlab. Esta aplicación se encargará de desentramar la data, calcular las posiciones de los objetos detectados y realizar un mapeo para poder visualizarlo. El diagrama general de la aplicación se puede apreciar en la siguiente figura.
 ### Interfaz
 ![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Diagrama%20General%20Aplicaci%C3%B3n.png)
