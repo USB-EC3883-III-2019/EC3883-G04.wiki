@@ -28,10 +28,10 @@ Para activarlo habrá que enviarle un pulso de disparo, el cual activará una ra
 
 ***
 ### Sensor infrarrojo
-***
+El sensor a usar es el SHARP GP2Y0A21YK, este es un sensor analógico cuya salida es el valor en voltaje el cual habrá que escalar a su valor en distancia mediante la caracterización de la siguiente curva:
 
-### Circuito de protección
 
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Anteproyecto/Curva%20de%20caracterizacion.PNG)
 
 ***
 
