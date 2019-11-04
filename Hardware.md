@@ -1,4 +1,4 @@
-# Circuito
+
 El proyecto cuenta con un circuito de alimentación regulada y acondicionamiento de señales para su correcto funcionamiento. 
 
 ## Alimentación Regulada
