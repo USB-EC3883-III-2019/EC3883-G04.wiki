@@ -9,6 +9,20 @@ La aplicación cuenta con cuatro partes principales:
 La Declaración y Configuración de Variables ocurre durante la primera parte de la función de startup de la aplicación. Esta se ejecuta de manera automática y en ella se reserva la memoria y configuran los parámetros iniciales de cada variable a utilizar más adelante.
 
 En particular, es importante notar que durante esta etapa se crea y configura el objeto puerto serial. Adicionalmente, durante esta etapa se crea el objeto “register” y se configuran los parámetros para cargar los datos recibidos al Data Log.
+            
+           
+            %Data Log Configuration
+            register = fopen('data_log.txt','wt');
+            format = 'Position=%d | Sonar = %d | Lidar = %d | Fusion = %d]\n';
+
+            %Port Creation
+            global puerto;
+            %Port Configuration
+            puerto=serial('COM8','BaudRate',9600);
+            puerto.InputBufferSize = 10000000;
+            %Port Open
+            fopen(puerto); 
+
 
 ## Interrupciones Generadas Por Botones
 Las Interrupciones Generadas por Botónes son tres. Una para el botón de Sonar, una para el botón de Lidar y una para el botón de Fusion. Cada una cambia el valor de la variable global que le corresponde acorde al estado en el que queda el botón al ser pulsado permitiendo controlar la información a graficar durante el loop principal.
