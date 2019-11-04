@@ -4,6 +4,8 @@ El proyecto cuenta con un circuito de alimentación regulada y acondicionamiento
 ## Alimentación Regulada
 La parte de alimentación regulada es un regulador de 5V que se encarga de suplir los sensores Sonar e Infrarojo y el motor de pasos. 
 
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/docs/Montaje/Regulador_5V/Regulador.png)
+
 ## Acondicionamiento
 La parte de acondicionamiento cuenta con:
 
