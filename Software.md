@@ -21,4 +21,5 @@ Este comando es especialmente importante porque es el responsable de hacer que l
 
 ## Función de Cierre
 La última función es la Función de Cierre. Esta se ejecuta al solicitar el cierre de la aplicación mediante el botón de cierre en la parte superior derecha de la misma. 
+
 Dicha pulsación, genera un callback a la función que se encarga de terminar el loop principal, cerrar los objetos puerto y register y resetear el estado de los instrumentos antes de eliminar el objeto aplicación de la memoria.
