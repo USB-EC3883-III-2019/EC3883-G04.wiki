@@ -1,4 +1,4 @@
-# Firmware
+
 ## Descripción general
 Para la codificación del microcontrolador se decidió realizarlo por etapas. Primeramente, se adquiere y filtra la data proveniente del sensor infrarrojo mediante el ADC del micro. Una vez guardada la data se cambia el estado mediante un flag indicando que ahora está listo para tomar la muestra del sonar cuando el flag y el flanco de bajada proveniente del PWM coincidan. Una vez tomada las muestras de ambos sensores se esperará al time interrupt para que cambie al siguiente estado donde finalmente se empaqueta y envia la data y luego se le indica al motor que debe moverse.
 
