@@ -10,7 +10,7 @@ La Declaración y Configuración de Variables ocurre durante la primera parte de
 
 En particular, es importante notar que durante esta etapa se crea y configura el objeto puerto serial. Adicionalmente, durante esta etapa se crea el objeto “register” y se configuran los parámetros para cargar los datos recibidos al Data Log.
 
-## Interrupciones Generadas Por Bonónes
+## Interrupciones Generadas Por Botones
 Las Interrupciones Generadas por Botónes son tres. Una para el botón de Sonar, una para el botón de Lidar y una para el botón de Fusion. Cada una cambia el valor de la variable global que le corresponde acorde al estado en el que queda el botón al ser pulsado permitiendo controlar la información a graficar durante el loop principal.
 
 La parte final de control, es el Loop Principal de Control. En esta etapa se recibe la data del puerto serial. Se sincroniza el lector con la trama recibida y se decodifica la misma para almacenarla, procesarla y graficarla como corresponda de acuerdo al estado de los botónes Sonar, Lidar y Fusion. 
