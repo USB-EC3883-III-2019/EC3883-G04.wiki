@@ -1,5 +1,3 @@
-# Anteproyecto 2: 
-
 Para la segunda etapa del laboratorio de Proyetos 3, se hará uso del montaje implementado durante la primera etapa para diseñar e implementar un circuito de comunicaciones cerrado.
 
 Para ello, se añadirá un receptor al circuito para poder recibir los mensajes enviados. Adicionalmente, será necesario reprogramar el software y el firmware a fin de permitir una comunicación bidireccional entre la computadora y el m icroprocesador.
