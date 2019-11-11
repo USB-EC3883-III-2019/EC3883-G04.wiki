@@ -17,3 +17,6 @@ Adicionalmente, el código implementado en el microprocesador debe ser capaz de:
 
 * Software:
 Esta etapa estará compuesta por una aplicación capaz de enviar y recibir data mediante un puerto serial siguiendo un protocolo de comunicación preestablecido. La aplicación, será diseñada e implementada en una computadora.
+
+
+
