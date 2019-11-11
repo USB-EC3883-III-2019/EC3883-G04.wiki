@@ -15,7 +15,6 @@ Esta etapa estará compuesta por el montaje del Sonar/Lidar con la adición del 
 
 * Firmware:
 Esta etapa se encargará de controlar el movimiento de la torre y los sensores en la misma, para localizar la ubicación del receptor de la siguiente torre en el circuito de comunicaciones. 
-
 Adicionalmente, el código implementado en el microprocesador debe ser capaz de: recibir información desde el ordenador mediante comunicación serial, recibir los mensajes enviados por las demás torres y enviar los mensajes recibidos a la siguiente torre u ordenador según corresponda.
 
 * Software:
