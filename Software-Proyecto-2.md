@@ -27,7 +27,38 @@ Esta función se ejecuta al iniciar la aplicación. En ella se crea y configura 
 Esta interupción se activa al cambiar el estado del selector de "Display" actualiza la información mostrada en el display de mensaje a enviar "To Send" de acuerdo a la opción seleccionada. Adicionalmente, la misma actualzia el valor o "value" del selector de dropdown al estado correspondiente entre ASCII, Binary o Decimal.
  
 ## Interrupción por cambio en el texto o mensaje a enviar.
-Esta se activa al tener marcada la ventana de ingresar texto "Message" y presionar la tecla "Enter". Esto 
+Esta se activa al tener marcada la ventana de ingresar texto "Message" y presionar la tecla "Enter". Esto actualiza el contenido del display "To Send" para mostrar el mensaje nuevo dependiendo del estado del selector de "Display"
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/software/Proyecto%202/Cambio%20de%20Mensaje%20a%20Enviar.png)
 
 
 ## Interrupción al presionar el botón de enviar.
+De manera similar a la interrupción de cambio de mensaje, esta interrupción verifica el estado del selector de "Display" para entramar y enviar el mensaje correspondiente por el puerto serial. Adicionalmente, en esta interrupción se empaqueta en los últimos 2 bytes de la trama las zonas correspondientes a las torres del circuito de comunicación cerrado según se tnga seleccionado en los selectores correspondientes.
+
+![](https://github.com/USB-EC3883-III-2019/EC3883-G04/blob/master/software/Proyecto%202/Diagrama%20Enviar%20Mensaje.png)
+
+Es de notar que los Bytes 1,2,3 y 4 a enviar no se envían en su estado "Binario". Este estado actúa como intermedio para poder entramar ek mensaje deseado independientemente del mensaje o estado del "Display" seleccionado. Antes de enviarse, cada byte es convertido a ASCII y luego si es enviado al puerto porque de lo contrario el comando fwrite envía un byte por cada 1 o 0 en la trama.
+
+`%Código de conversión y envío
+
+            baux1 = bin2dec(byte_1);
+            b1 = char(baux1);
+            fwrite(puerto,b1)
+            b1
+            
+            baux2 = bin2dec(byte_2);
+            b2 = char(baux2);
+            fwrite(puerto,b2)
+            b2
+            
+            baux3 = bin2dec(byte_3);
+            b3 = char(baux3)    ;        
+            fwrite(puerto,b3)
+            b3
+            
+            baux4 = bin2dec(byte_4);
+            b4 = char(baux4);
+            fwrite(puerto,b4)
+            b4
+            `
+Como se puede apreciar en el código, los bytes entramados en binario se encuentran en las variables byte_#, estos se pasan a decimal usando las variables auxiliares baux 1-4 y finalmente a ASCII en las variables b1, b2. b3 y b4 que son evniadas utilizando el comando fwrite.
